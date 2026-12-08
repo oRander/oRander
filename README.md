@@ -85,34 +85,6 @@ Gerador de cartões de recitativo: busca o capítulo da Bíblia, permite escolhe
 <tr>
 <td width="50%" valign="top">
 
-### 🥟 [Salgados O Fabuloso](https://github.com/oRander/frontend-ofabuloso)
-
-Front-end do site institucional e sistema de pedidos de uma marca de salgados, com páginas de lojas, franquia e revenda. Design responsivo voltado a clientes e revendedores.
-
-![Angular](https://img.shields.io/badge/Angular_20-DD0031?style=flat-square&logo=angular&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-
-[Código](https://github.com/oRander/frontend-ofabuloso)
-
-</td>
-<td width="50%" valign="top">
-
-### 🚚 [BS Fleet API](https://github.com/oRander/bs-fleet-api) <sub>em desenvolvimento</sub>
-
-API REST com Spring Boot 4 e Java 25, persistência com JPA e PostgreSQL, validação de dados e documentação automática com OpenAPI/Swagger.
-
-![Java](https://img.shields.io/badge/Java_25-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot_4-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-[Código](https://github.com/oRander/bs-fleet-api)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 ### 🍷 [Problema do Garçom](https://github.com/oRander/ProblemaGarcom)
 
 Simulação visual de um garçom servindo 300 convidados em um salão, comparando a distância percorrida conforme a capacidade da bandeja. Projeto de Programação Paralela e Distribuída.
